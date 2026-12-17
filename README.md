@@ -20,6 +20,17 @@ ULAHostV2 with ula_driver_libusb mod
 1. ファーム転送後のULAを選択し、Connectボタンを押します。
 1. あとは通常通りULA-HostV2を使用します。
 
+## FLASH2ADVANCEのUSBケーブルを使う場合
+
+FLASH2ADVANCE（F2A）のUSBリンカーケーブルはULAの改変版のため、通常ULA用の `gba_boot.bix` ではなく、同梱の `gba_boot_f2a_lmt.bix` を転送する必要があります。
+
+1. ULAHostV2を起動し、デバイスの接続画面で転送するファイル欄を `gba_boot_f2a_lmt.bix` に変更します（ファイルをドラッグ＆ドロップしても指定できます）。
+2. Transferボタンでファームウェアを転送します。
+   - (初回) ファーム転送後のデバイスにZadigを使ってWinUSBドライバをインストールします。
+3. ファーム転送後のデバイスを選択し、Connectボタンを押します。GBAはStart+Selectを押しながら電源を入れてください。
+
+※ ROMの吸い出しはこの手順で動作確認できていますが、セーブデータの吸い出しはできない場合があります（EEPROMカートリッジで「No Cartridge !!」になる実例あり）。原因は未特定です。
+
 # how to use ULA-GP
 手動でFirmwareを転送することでULA-GPを使用する事ができます。
 
